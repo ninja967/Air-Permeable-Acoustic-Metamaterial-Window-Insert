@@ -1,0 +1,9 @@
+GitHub Repository URL:
+https://github.com/ninja967/Air-Permeable-Acoustic-Metamaterial-Window-Insert
+
+Team Members:
+- Nallimilli Sarath Pavan Kumar Reddy (24BSM040)
+- Palthi Anji (24BSM041)
+
+Course: Computer-Aided Product Development (CAPD)
+Professor: Dr. Sunil Agrawal

@@ -6,26 +6,21 @@
 # Python caches
 __pycache__/
 *.pyc
+*.pyo
 
-# Unrelated legacy toll plaza files
-Automatic_Toll_Plaza*
-build_4slide_ppt.py
-build_clean_ppt.py
-build_ppt.py
-create_cad_redesign.py
-build_full_redesign.py
-build_perfect_robot.py
-generate_simulation_video.py
-toll_plaza_hero.jpg
-Toll_Plaza_Interactive_Simulation.html
-crop_renders.py
-generate_renders.py
-generate_metamaterial.py
+# Cropped render duplicates
 *_cropped.png
+
+# Test / temp images
 test_*.png
+
+# Logs
 *.log
 
 # Windows / Editor
 Thumbs.db
 .DS_Store
 .vscode/
+
+# Large video files (keep in 02_Videos but exclude from tracking if too large)
+# 02_Videos/*.mp4
